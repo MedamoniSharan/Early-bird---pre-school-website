@@ -194,8 +194,8 @@ export const PROGRAMS: ProgramInfo[] = [
     ageRange: '4 – 5 Years',
     timing: 'Mon – Fri · 9:00 AM – 3:00 PM',
     stageLabel: 'Early Literacy & Logical Thinking',
-    image: '/images/facebook/outdoor_nature_study_activity.jpg',
-    imageAlt: 'Early Wings LKG students actively exploring nature, science discovery, and numeracy',
+    image: '/images/classroom/lkg_montessori_number_rods.jpg',
+    imageAlt: 'Early Wings LKG students arranging colorful Montessori number rods on classroom floor mats',
     accentHex: '#059669',
     surfaceTint: 'bg-emerald-50 border-emerald-200',
     summary:
