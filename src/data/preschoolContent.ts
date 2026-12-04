@@ -130,6 +130,11 @@ export const HERO_MILESTONES = [
     subtext: 'EYES National Ranking (2024)',
   },
   {
+    value: 'Woman Acharya',
+    label: 'Of the Year (2024)',
+    subtext: 'Ek Nari 100 Pe Bhari Award',
+  },
+  {
     value: '10 Years',
     label: 'Dr. Kiran Bedi Honours',
     subtext: 'Outstanding Contribution to Early Education (10 Oct 2026)',

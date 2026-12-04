@@ -26,6 +26,7 @@ interface QuickFormState {
 const MILESTONE_STYLES = [
   'bg-[#FFF5D6] border-amber-200 text-[#4C227C]',
   'bg-[#E8F6FF] border-sky-200 text-[#0369A1]',
+  'bg-[#F5F0FF] border-purple-200 text-[#6D28D9]',
   'bg-[#E9FAF0] border-emerald-200 text-[#047857]',
   'bg-[#FFF0F3] border-rose-200 text-[#BE123C]',
 ];
@@ -344,15 +345,15 @@ export function HeroSection({ onNavigate }: HeroSectionProps) {
       {/* Fluffy Cloud Transition into Pastel Milestone Blocks */}
       <WaveDivider fillColor="#FFFEFA" bgColor="#4C227C" variant="clouds" />
 
-      {/* 4-Column Pastel Rainbow Milestone Blocks */}
+      {/* 5-Column Pastel Rainbow Milestone Blocks */}
       <div className="bg-[#FFFEFA] text-slate-900 py-8">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 grid grid-cols-2 lg:grid-cols-4 gap-3.5 sm:gap-6">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 grid grid-cols-2 lg:grid-cols-5 gap-3.5 sm:gap-5">
           {HERO_MILESTONES.map((item, idx) => (
             <div
-              key={item.label}
-              className={`border-2 rounded-3xl p-4 sm:p-5 text-center ${MILESTONE_STYLES[idx % MILESTONE_STYLES.length]}`}
+              key={`${item.value}-${item.label}`}
+              className={`border-2 rounded-3xl p-4 sm:p-5 text-center flex flex-col justify-center ${MILESTONE_STYLES[idx % MILESTONE_STYLES.length]}`}
             >
-              <p className="font-display text-xl sm:text-3xl font-bold tabular-nums">
+              <p className="font-display text-lg sm:text-2xl font-bold tabular-nums leading-tight">
                 {item.value}
               </p>
               <p className="text-xs sm:text-sm font-bold text-slate-900 mt-1">{item.label}</p>
