@@ -114,8 +114,8 @@ export function SocialMediaSection({ onNavigate }: SocialMediaSectionProps) {
                 </div>
                 <div className="rounded-xl overflow-hidden aspect-square border border-sky-200 shadow-xs">
                   <img
-                    src="/images/facebook/festival_janmashtami_krishna_celebration.jpg"
-                    alt="Sri Krishna Janmashtami celebration from Facebook"
+                    src="/images/janmashtami/janmashtami_radha_krishna_costumes.jpg"
+                    alt="Sri Krishna Janmashtami celebration at Early Wings Preschool"
                     className="w-full h-full object-cover"
                   />
                 </div>
