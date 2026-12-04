@@ -171,8 +171,8 @@ export const PROGRAMS: ProgramInfo[] = [
     ageRange: '3 – 4 Years',
     timing: 'Mon – Fri · 9:00 AM – 12:30 PM',
     stageLabel: 'Language & Sensory Foundations',
-    image: '/images/classroom/classroom_montessori_number_dots_puzzle_girl.jpg',
-    imageAlt: 'Early Wings Nursery student concentrating on wooden number and quantity puzzle cards (1 to 10)',
+    image: '/images/classroom/nursery_phonics_teacher_guidance.jpg',
+    imageAlt: 'Early Wings Nursery educator guiding a student with phonics sound cards in the Montessori classroom',
     accentHex: '#0284C7',
     surfaceTint: 'bg-sky-50 border-sky-200',
     summary:
