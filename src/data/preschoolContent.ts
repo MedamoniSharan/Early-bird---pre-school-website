@@ -132,7 +132,7 @@ export const HERO_MILESTONES = [
   {
     value: '10 Years',
     label: 'Dr. Kiran Bedi Honour',
-    subtext: 'Outstanding Contribution (10 Oct 2026)',
+    subtext: 'Outstanding Contribution to Early Education (10 Oct 2026)',
   },
   {
     value: '2–6 Yrs',
@@ -503,10 +503,10 @@ export const JOURNEY_ACHIEVEMENTS: AchievementItem[] = [
   },
   {
     year: '2026',
-    title: '10 Years of Contribution Award — Honoured by Dr. Kiran Bedi',
+    title: 'Outstanding Contribution to Early Education — Honoured by Dr. Kiran Bedi',
     organization: 'Early Years Educators Summit 2026 (11th Edition) · The LaLiT, Mumbai (10 October 2026)',
     detail:
-      'Chief Guest Dr. Kiran Bedi presented the prestigious #EYES2026HONOURS award to Ms. Karunamai Nandamuri for 10 glorious years of dedication to early childhood education.',
+      'Chief Guest Dr. Kiran Bedi presented the prestigious #EYES2026HONOURS award to Ms. Karunamai Nandamuri for Outstanding Contribution to Early Education over 10 glorious years.',
   },
 ];
 
@@ -565,7 +565,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
   {
     id: 'award-eyes2026-stage',
     category: 'certificates',
-    title: '10 Years Contribution Award — Honoured by Dr. Kiran Bedi',
+    title: 'Outstanding Contribution to Early Education — Honoured by Dr. Kiran Bedi',
     subtitle: 'Chief Guest Dr. Kiran Bedi presenting #EYES2026HONOURS at The LaLiT, Mumbai',
     year: '10 October 2026',
     image: '/assets/aistudio/83c150fc-e205-47a3-8a0e-f11a486b5218_42a00dae.jpg',
