@@ -72,7 +72,7 @@ export function AboutUsPage({ onNavigate }: AboutUsPageProps) {
             </p>
             <div className="pt-3 border-t border-amber-300/80 text-center">
               <p className="text-xs font-bold text-[#B45309] uppercase tracking-wide mb-1">
-                Core Belief
+                Our Motto
               </p>
               <p className="text-base sm:text-lg font-bold text-slate-950">
                 “{SCHOOL_IDENTITY.belief}”

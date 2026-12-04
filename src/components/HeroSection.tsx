@@ -139,7 +139,7 @@ export function HeroSection({ onNavigate }: HeroSectionProps) {
               </blockquote>
               <div className="pt-2 border-t border-white/10 text-center space-y-0.5">
                 <p className="font-bold text-[#FFBE0B] uppercase tracking-wide text-[10px] sm:text-xs">
-                  Core Belief
+                  Our Motto
                 </p>
                 <p className="font-bold text-white text-xs sm:text-sm">
                   “{SCHOOL_IDENTITY.belief}”

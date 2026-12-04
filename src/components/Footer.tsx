@@ -48,7 +48,7 @@ export function Footer({ onNavigate }: FooterProps) {
                 “{SCHOOL_IDENTITY.visionQuote}” — <span className="font-bold text-[#FFBE0B] not-italic">{SCHOOL_IDENTITY.visionSource}</span>
               </p>
               <p className="text-xs text-purple-200 font-semibold">
-                <span className="text-[#FFBE0B]">Core Belief:</span> “{SCHOOL_IDENTITY.belief}”
+                <span className="text-[#FFBE0B]">Our Motto:</span> “{SCHOOL_IDENTITY.belief}”
               </p>
               <p className="text-xs text-amber-200/90 font-medium">
                 <span className="text-[#FFBE0B] font-bold">Powered by:</span> Kreedo Early Childhood Solutions. Bengaluru.
