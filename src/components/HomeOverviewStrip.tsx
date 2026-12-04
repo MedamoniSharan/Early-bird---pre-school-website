@@ -62,7 +62,7 @@ const PATHWAYS: {
 export function HomeOverviewStrip({ onNavigate }: HomeOverviewStripProps) {
   return (
     <section className="bg-[#FFFEFA] overflow-hidden">
-      <WaveDivider fillColor="#FFFEFA" bgColor="#EFE4FF" variant="hills" />
+      <WaveDivider fillColor="#FFFEFA" bgColor="#FFF8DC" variant="hills" />
 
       <div className="max-w-6xl mx-auto px-4 sm:px-6 py-12 sm:py-16 space-y-12">
         {/* Highlighted Director / Founder & Principal Spotlight on Landing Page */}

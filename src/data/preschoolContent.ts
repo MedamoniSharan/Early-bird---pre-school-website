@@ -1057,3 +1057,61 @@ export const MONTESSORI_EDUCATORS: EducatorProfile[] = [
       'Reading readiness, bilingual oral confidence, tactile geometry, and primary school transition support.',
   },
 ];
+
+export interface ParentFeedbackItem {
+  id: string;
+  author: string;
+  relation: string;
+  accentColor: string;
+  highlight: string;
+  paragraphs: string[];
+}
+
+export const PARENT_FEEDBACK: ParentFeedbackItem[] = [
+  {
+    id: 'feedback-sriyansh-mother',
+    author: "Sriyansh's Mother",
+    relation: 'Mother of Hadvitha · Early Wings Parent',
+    accentColor: '#4C227C',
+    highlight: 'Confidence, Hands-On Montessori Learning & Independence',
+    paragraphs: [
+      'We are extremely happy with our experience at Early Wings Preschool. My daughter, Hadvitha, has grown tremendously in confidence, communication, and overall development during her time here.',
+      "A special appreciation to Principal Karunamai ma'am for her inspiring vision and thoughtful approach to Montessori education. Her belief that every child has unique potential is reflected in the school's nurturing environment. The emphasis on hands-on learning, independence, and self-discovery encourages children to explore, engage in meaningful activities, and develop their inner capabilities at their own pace.",
+      "The teachers are caring, dedicated, and supportive, making learning enjoyable and stress-free. We are grateful to the entire Early Wings team for laying a strong foundation for our child's future. Highly recommended for parents seeking holistic development and quality early childhood education.",
+    ],
+  },
+  {
+    id: 'feedback-deva-kumar',
+    author: 'Deva Kumar',
+    relation: 'Parent of Nursery Student (2025–2026)',
+    accentColor: '#059669',
+    highlight: 'Safe, Joyful Environment, Hygiene & National Recognition',
+    paragraphs: [
+      'My daughter studied at Early Wings Pre-School in Nursery for the academic year 2025–2026. We are very happy with the experience she had here. The teachers are very caring, patient, and truly dedicated to the children’s growth. They create a safe and joyful environment where kids feel comfortable and excited to learn.',
+      'Our daughter has shown great improvement in her communication, social skills, and confidence. The activities are well-planned, engaging, and help in overall growth through both learning and play. Early Wings Pre-School maintains good hygiene and safety standards which gives us peace of mind as parents.',
+      'Early Wings Pre-School was awarded as one of the Top 100 Preschools in India (2022–2023) and Top 50 Preschools in India (2023–2024). We are thankful to the School Principal and Staff for taking care of our child.',
+    ],
+  },
+  {
+    id: 'feedback-tanmai-mother',
+    author: 'Mother of Tanmai',
+    relation: 'Early Wings Preschool Parent · Vijayawada',
+    accentColor: '#D97706',
+    highlight: 'Best Preschool in Vijayawada & Individual Attention',
+    paragraphs: [
+      'Best Preschool in Vijayawada. Peaceful and healthy environment for the kids. Montessori teaching methodology at its best.',
+      'Each child gets individual attention from the teachers, with staff guided by a very capable Principal Madam. Moreover, this school has been selected as one of the "Best 100 Preschools" in India.',
+    ],
+  },
+  {
+    id: 'feedback-anjana-menon',
+    author: 'Anjana Menon',
+    relation: 'Parent · Kanuru, Vijayawada',
+    accentColor: '#E11D48',
+    highlight: 'Human Values, Friendship, Sharing & Joyful Learning',
+    paragraphs: [
+      'Early Wings Preschool at Kanuru, Vijayawada is one of the best schools for budding kids. The teachers and staff are really good, and the style of teaching adopted by the school is very interesting for the kids to learn.',
+      'They also instill many other human values like friendship, companionship, and the need for sharing and caring apart from routine teaching. Kids enjoy going to school.',
+    ],
+  },
+];

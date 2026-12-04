@@ -9,6 +9,7 @@ import { PageId } from './data/preschoolContent';
 import { Navbar } from './components/Navbar';
 import { HeroSection } from './components/HeroSection';
 import { WhyChooseSection } from './components/WhyChooseSection';
+import { FeedbackSection } from './components/FeedbackSection';
 import { HomeOverviewStrip } from './components/HomeOverviewStrip';
 import { AboutUsPage } from './components/AboutUsPage';
 import { ProgramsSection } from './components/ProgramsSection';
@@ -61,6 +62,7 @@ export default function App() {
               <HeroSection onNavigate={handleNavigate} />
               <ProgramsSection onNavigate={handleNavigate} showPageHeader={false} />
               <WhyChooseSection />
+              <FeedbackSection />
               <HomeOverviewStrip onNavigate={handleNavigate} />
             </>
           )}
