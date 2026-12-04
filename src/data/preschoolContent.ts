@@ -131,7 +131,7 @@ export const HERO_MILESTONES = [
   },
   {
     value: '10 Years',
-    label: 'Dr. Kiran Bedi Honour',
+    label: 'Dr. Kiran Bedi Honours',
     subtext: 'Outstanding Contribution to Early Education (10 Oct 2026)',
   },
   {
