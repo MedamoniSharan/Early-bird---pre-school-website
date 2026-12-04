@@ -1108,8 +1108,8 @@ export const MONTESSORI_EDUCATORS: EducatorProfile[] = [
     role: 'Classroom Teachers & Early Learning Guides',
     credentials:
       'Accredited Early Childhood Montessori Methodology & Kreedo Learning Framework (Ages 2–6 Yrs)',
-    image: '/images/facebook/educators_montessori_facilitators.jpg',
-    alt: 'Montessori certified educators and facilitators guiding children in the Early Wings classroom',
+    image: '/images/staff/staff_team_and_students_lawn_celebration.jpg',
+    alt: 'Early Wings Preschool teaching staff and students smiling together on the campus lawn',
     experience: 'Continuous Pedagogy Training & Child Safety Certified',
     specialty:
       'Low 1:10 teacher-to-child ratio, phonics development, sensorial apparatus guidance, and emotional nurturing.',
