@@ -1087,8 +1087,8 @@ export const MONTESSORI_EDUCATORS: EducatorProfile[] = [
     role: 'Classroom Teachers & Early Learning Guides',
     credentials:
       'Accredited Early Childhood Montessori Methodology & Kreedo Learning Framework (Ages 2–6 Yrs)',
-    image: '/images/staff/staff_faculty_educators_garden_group.jpg',
-    alt: 'Early Wings Preschool certified Montessori and Kreedo teaching staff gathered in the school garden',
+    image: '/images/facebook/educators_montessori_facilitators.jpg',
+    alt: 'Montessori certified educators and facilitators guiding children in the Early Wings classroom',
     experience: 'Continuous Pedagogy Training & Child Safety Certified',
     specialty:
       'Low 1:10 teacher-to-child ratio, phonics development, sensorial apparatus guidance, and emotional nurturing.',
@@ -1098,8 +1098,8 @@ export const MONTESSORI_EDUCATORS: EducatorProfile[] = [
     role: 'Hands-On Learning Lab Mentors',
     credentials:
       'Specialists in Sensory Labs, Practical Life, Fine Motor Skills & Oral Book Recitation',
-    image: '/images/staff/staff_team_and_students_lawn_celebration.jpg',
-    alt: 'Early Wings teachers and students celebrating together on the preschool garden lawn',
+    image: '/images/staff/staff_faculty_educators_garden_group.jpg',
+    alt: 'Early Wings Preschool certified Montessori and Kreedo teaching staff gathered in the school garden',
     experience: 'Individual Attention for Playgroup, Nursery, LKG & UKG',
     specialty:
       'Reading readiness, bilingual oral confidence, tactile geometry, and primary school transition support.',
