@@ -496,6 +496,13 @@ export const JOURNEY_ACHIEVEMENTS: AchievementItem[] = [
   },
   {
     year: '2024',
+    title: 'Woman Acharya of the Year — Ek Nari 100 Pe Bhari',
+    organization: 'Global Empire Events & Bizturban.TV · Radisson Blu, Paschim Vihar, New Delhi (31 May 2024)',
+    detail:
+      'Ms. Karunamai Nandamuri was honoured with the Ek Nari 100 Pe Bhari "Woman Acharya of the Year" award & Certificate of Recognition under Women Leading in Education & Entrepreneurship.',
+  },
+  {
+    year: '2024',
     title: 'Top 50 Preschools in India (#EYES2024)',
     organization: 'ECDLA & GEC · Radisson Hi-Tech City, Hyderabad (27 July 2024)',
     detail:
@@ -624,6 +631,15 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     year: '27 July 2024',
     image: '/assets/aistudio/4d1a81fc-8c74-446b-b36f-745c62b3c804_940fc1ea.jpg',
     alt: 'Certificate of Recognition certifying Early Wings Preschool Vijayawada as one of the Top 50 Preschools in India at EYES 2024',
+  },
+  {
+    id: 'cert-ek-nari-woman-acharya-2024',
+    category: 'certificates',
+    title: 'Woman Acharya of the Year — Ek Nari 100 Pe Bhari',
+    subtitle: 'Trophy & Certificate of Recognition awarded to Ms. Karunamai Nandamuri at Radisson Blu, New Delhi',
+    year: '31 May 2024',
+    image: '/images/awards/ek_nari_woman_acharya_2024.jpg',
+    alt: 'Ek Nari 100 Pe Bhari Woman Acharya of the Year 2024 trophy and Certificate of Recognition presented to Ms. Karunamai Nandamuri',
   },
   {
     id: 'cert-distinguished-leader',
