@@ -70,11 +70,11 @@ export function AboutUsPage({ onNavigate }: AboutUsPageProps) {
             <p className="text-xs sm:text-sm font-medium text-[#4C227C]">
               — {SCHOOL_IDENTITY.visionSource} · Our Guiding Vision
             </p>
-            <div className="pt-3 border-t border-amber-300/80">
-              <p className="text-xs font-semibold text-[#B45309] uppercase tracking-wide mb-1">
+            <div className="pt-3 border-t border-amber-300/80 text-center">
+              <p className="text-xs font-bold text-[#B45309] uppercase tracking-wide mb-1">
                 Core Belief
               </p>
-              <p className="text-sm sm:text-base font-bold text-slate-900">
+              <p className="text-base sm:text-lg font-bold text-slate-950">
                 “{SCHOOL_IDENTITY.belief}”
               </p>
             </div>

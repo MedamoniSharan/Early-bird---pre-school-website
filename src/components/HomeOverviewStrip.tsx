@@ -146,8 +146,8 @@ export function HomeOverviewStrip({ onNavigate }: HomeOverviewStripProps) {
               <p className="text-sm sm:text-base text-slate-800 font-bold italic leading-snug">
                 “{SCHOOL_IDENTITY.visionQuote}” — <span className="font-bold text-[#4C227C] not-italic">{SCHOOL_IDENTITY.visionSource}</span>
               </p>
-              <p className="text-xs sm:text-sm text-slate-700 font-semibold pt-0.5">
-                <span className="font-bold text-[#B45309]">Core Belief:</span> “{SCHOOL_IDENTITY.belief}”
+              <p className="text-sm sm:text-base text-slate-900 font-bold text-center pt-1.5">
+                <span className="text-[#B45309]">Core Belief:</span> “{SCHOOL_IDENTITY.belief}”
               </p>
             </div>
           </div>

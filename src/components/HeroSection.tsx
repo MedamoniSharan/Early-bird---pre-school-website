@@ -137,9 +137,13 @@ export function HeroSection({ onNavigate }: HeroSectionProps) {
               <blockquote className="font-display text-xs sm:text-sm font-medium italic text-white/95 leading-relaxed">
                 “{SCHOOL_IDENTITY.visionQuote}”
               </blockquote>
-              <div className="pt-1.5 border-t border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-1 text-[11px] sm:text-xs text-purple-100">
-                <span className="font-bold text-[#FFBE0B]">Core Belief:</span>
-                <span className="font-medium text-slate-100">“{SCHOOL_IDENTITY.belief}”</span>
+              <div className="pt-2 border-t border-white/10 text-center space-y-0.5">
+                <p className="font-bold text-[#FFBE0B] uppercase tracking-wide text-[10px] sm:text-xs">
+                  Core Belief
+                </p>
+                <p className="font-bold text-white text-xs sm:text-sm">
+                  “{SCHOOL_IDENTITY.belief}”
+                </p>
               </div>
             </div>
 
@@ -164,8 +168,8 @@ export function HeroSection({ onNavigate }: HeroSectionProps) {
                 <span>Explore Services & Programmes</span>
                 <ArrowRight className="w-4 h-4 shrink-0" aria-hidden="true" />
               </button>
-              <p className="text-xs sm:text-sm text-purple-100 font-semibold text-center sm:text-left">
-                {SCHOOL_IDENTITY.belief}
+              <p className="text-xs sm:text-sm text-white font-bold text-center flex-1">
+                “{SCHOOL_IDENTITY.belief}”
               </p>
             </div>
           </div>
