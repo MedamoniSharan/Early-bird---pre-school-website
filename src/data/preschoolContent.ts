@@ -148,8 +148,8 @@ export const PROGRAMS: ProgramInfo[] = [
     ageRange: '2 – 3 Years',
     timing: 'Mon – Fri · 9:00 AM – 12:30 PM',
     stageLabel: 'First Steps in Discovery',
-    image: '/images/facebook/classroom_toddler_learning_play.jpg',
-    imageAlt: 'Early Wings Playgroup toddlers engaged in joyful sensory and tactile learning with educators',
+    image: '/images/classroom/playgroup_montessori_cylinder_blocks.jpg',
+    imageAlt: 'Early Wings Playgroup toddlers working with Montessori knobbed cylinder blocks on floor mats',
     accentHex: '#F59E0B',
     surfaceTint: 'bg-amber-50 border-amber-200',
     summary:
