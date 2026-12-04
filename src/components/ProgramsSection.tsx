@@ -230,7 +230,7 @@ export function ProgramsSection({
                   </div>
                   <div className="p-6 space-y-3">
                     <h4 className="font-display text-xl font-bold text-slate-950">
-                      LKG: Phonics Blending, Numeracy & Logic
+                      LKG: Phonics, Early Literacy, Numeracy & Logical Thinking
                     </h4>
                     <p className="text-sm text-slate-600 leading-relaxed font-medium">
                       Following gentle Playgroup foundations, LKG introduces structured Montessori workstations, CVC word blending, quantities & numerals 1–50, tactile shapes, and Telugu/English Oral Book rhymes.
