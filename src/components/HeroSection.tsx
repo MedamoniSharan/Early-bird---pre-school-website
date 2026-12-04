@@ -128,7 +128,7 @@ export function HeroSection({ onNavigate }: HeroSectionProps) {
             <div className="bg-[#3A1763]/85 backdrop-blur-xs border border-[#FFBE0B]/40 rounded-2xl p-3.5 sm:p-4 shadow-lg space-y-2">
               <div className="flex items-center justify-between gap-2 flex-wrap">
                 <span className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-[#FFBE0B] text-[#2A104C] text-[10px] sm:text-xs font-bold uppercase tracking-wider">
-                  Vision · Bible Verse
+                  Our Vision - Core Belief
                 </span>
                 <span className="text-xs font-semibold text-amber-300">
                   {SCHOOL_IDENTITY.visionSource}

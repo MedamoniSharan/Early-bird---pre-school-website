@@ -141,7 +141,7 @@ export function HomeOverviewStrip({ onNavigate }: HomeOverviewStripProps) {
             </h2>
             <div className="pt-2 border-t border-amber-300/60 space-y-1">
               <p className="text-xs font-bold text-[#4C227C] uppercase tracking-wide">
-                Vision · Bible Verse
+                Our Vision - Core Belief
               </p>
               <p className="text-sm sm:text-base text-slate-800 font-bold italic leading-snug">
                 “{SCHOOL_IDENTITY.visionQuote}” — <span className="font-bold text-[#4C227C] not-italic">{SCHOOL_IDENTITY.visionSource}</span>

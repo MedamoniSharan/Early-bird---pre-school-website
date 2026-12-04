@@ -58,7 +58,7 @@ export function AboutUsPage({ onNavigate }: AboutUsPageProps) {
           <div className="lg:col-span-5 bg-[#FFF5D6] border-2 border-amber-200 rounded-3xl p-6 sm:p-8 space-y-4">
             <div className="flex items-center justify-between gap-2 flex-wrap">
               <span className="px-2.5 py-1 rounded-full bg-[#B45309] text-white text-[11px] font-semibold uppercase tracking-wide">
-                Vision · Bible Verse
+                Our Vision - Core Belief
               </span>
               <span className="text-xs font-semibold text-[#4C227C]">
                 {SCHOOL_IDENTITY.visionSource}
