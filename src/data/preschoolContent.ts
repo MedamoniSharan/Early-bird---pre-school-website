@@ -217,8 +217,8 @@ export const PROGRAMS: ProgramInfo[] = [
     ageRange: '5 – 6 Years',
     timing: 'Mon – Fri · 9:00 AM – 3:00 PM',
     stageLabel: 'School & Life Readiness',
-    image: '/images/classroom/classroom_montessori_decimal_math_work_cycle.jpg',
-    imageAlt: 'Early Wings UKG children mastering decimal place values (units, tens, hundreds) on Montessori floor mats',
+    image: '/images/classroom/ukg_movable_alphabet_word_building.jpg',
+    imageAlt: 'Early Wings UKG student building digraph words with the Montessori movable alphabet box',
     accentHex: '#E11D48',
     surfaceTint: 'bg-rose-50 border-rose-200',
     summary:
