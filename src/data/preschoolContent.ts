@@ -820,14 +820,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     alt: 'Children enjoying safe trampoline and outdoor motor activities on the preschool campus',
   },
   {
-    id: 'educators-montessori-team',
-    category: 'classroom',
-    title: 'Montessori Trained Teachers & Caring Facilitators',
-    subtitle: 'Dedicated, APPTI & Kreedo certified educators providing loving 1:10 mentorship',
-    image: '/images/facebook/educators_montessori_facilitators.jpg',
-    alt: 'Montessori certified teachers and educators at Early Wings Preschool',
-  },
-  {
     id: 'teachers-mentorship-achieve',
     category: 'classroom',
     title: 'Individualized Classroom Mentorship & Achievements',
