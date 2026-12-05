@@ -31,9 +31,9 @@ export function Footer({ onNavigate }: FooterProps) {
               className="w-24 h-24 sm:w-28 sm:h-28 rounded-full bg-white p-1.5 ring-4 ring-[#FFBE0B] shrink-0 shadow-lg overflow-hidden"
             >
               <img
-                src="/assets/aistudio/image_bbab54bb.png"
+                src="/images/early_wings_logo.jpg"
                 alt="Early Wings Preschool official emblem"
-                className="w-full h-full object-contain scale-105 contrast-110"
+                className="w-full h-full object-contain"
               />
             </button>
 

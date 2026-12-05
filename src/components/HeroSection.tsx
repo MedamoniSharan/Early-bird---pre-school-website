@@ -91,9 +91,9 @@ export function HeroSection({ onNavigate }: HeroSectionProps) {
             <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4 sm:gap-5">
               <div className="w-20 h-20 sm:w-28 sm:h-28 rounded-full bg-white p-1.5 ring-4 ring-[#FFBE0B] shadow-xl overflow-hidden shrink-0">
                 <img
-                  src="/assets/aistudio/image_bbab54bb.png"
+                  src="/images/early_wings_logo.jpg"
                   alt="Early Wings Preschool official crest"
-                  className="w-full h-full object-contain scale-105 contrast-110"
+                  className="w-full h-full object-contain"
                 />
               </div>
 

@@ -35,9 +35,9 @@ export function Navbar({ activePage, onNavigate }: NavbarProps) {
         >
           <span className="inline-flex items-center justify-center h-11 w-11 sm:h-16 sm:w-16 rounded-full bg-white p-0.5 ring-2 ring-[#4C227C]/25 shadow-sm overflow-hidden shrink-0">
             <img
-              src="/assets/aistudio/image_bbab54bb.png"
+              src="/images/early_wings_logo.jpg"
               alt="Early Wings Preschool logo"
-              className="h-full w-full object-contain scale-105 contrast-110"
+              className="h-full w-full object-contain"
             />
           </span>
           <span>Early Wings</span>
