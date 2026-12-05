@@ -804,22 +804,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     alt: 'Outdoor Sri Krishna Janmashtami altar decorated with marigold garlands, peacock feathers, and clay pots',
   },
   {
-    id: 'annual-dance-performance',
-    category: 'activities',
-    title: 'Annual Cultural Dance & Stage Performances',
-    subtitle: 'Building stage courage, rhythm, team coordination, and joyful self-expression',
-    image: '/images/facebook/annual_day_cultural_dance_celebration.jpg',
-    alt: 'Preschool children in bright traditional costumes performing cultural dance on stage',
-  },
-  {
-    id: 'annual-kids-performance',
-    category: 'activities',
-    title: 'Children’s Day & Annual Day Celebrations',
-    subtitle: 'Celebrating every child’s voice, talents, and smiles with certificates and encouragement',
-    image: '/images/facebook/annual_day_kids_performance_smile.jpg',
-    alt: 'Early Wings children smiling proudly with their performance certificates',
-  },
-  {
     id: 'childrens-day-sports-1',
     category: 'activities',
     title: 'Children’s Day — Born to Win Sports Day',
@@ -858,22 +842,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     subtitle: 'Experiential learning visits to Undavalli Caves and regional heritage sites',
     image: '/images/facebook/school_field_trip_monument_visit.jpg',
     alt: 'Early Wings preschool learners on a guided educational field trip to heritage monuments',
-  },
-  {
-    id: 'playground-play',
-    category: 'activities',
-    title: 'Campus Playground & Gross Motor Play',
-    subtitle: 'Trampoline, climbing gym, balance beams, and safe open-air physical fun',
-    image: '/images/facebook/school_playground_trampoline_activity.jpg',
-    alt: 'Children enjoying safe trampoline and outdoor motor activities on the preschool campus',
-  },
-  {
-    id: 'teachers-mentorship-achieve',
-    category: 'classroom',
-    title: 'Individualized Classroom Mentorship & Achievements',
-    subtitle: 'Guiding each child at their developmental pace with warmth, patience, and positive praise',
-    image: '/images/facebook/teachers_and_students_achievement.jpg',
-    alt: 'Preschool teacher proudly mentoring students with hands-on learning materials',
   },
   // Authentic Campus & Staff Photos
   {
@@ -980,22 +948,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     subtitle: 'Exploring place values alongside classroom illustrated murals: Life Cycle of a Hen and Butterfly',
     image: '/images/classroom/classroom_kreedo_math_and_science_murals.jpg',
     alt: 'Preschoolers working with number cards on mats in front of Life Cycle of a Hen and Butterfly wall murals',
-  },
-  {
-    id: 'classroom-children-activity',
-    category: 'classroom',
-    title: 'Hands-On Kreedo & Montessori Work Cycle',
-    subtitle: 'Concentration, self-directed exploration, and practical life problem solving',
-    image: '/images/facebook/classroom_children_studying_activity.jpg',
-    alt: 'Children engaged with Montessori sensory learning trays and math materials in classroom',
-  },
-  {
-    id: 'classroom-toddler-play',
-    category: 'classroom',
-    title: 'Playgroup & Nursery Sensory Discovery',
-    subtitle: 'Tactile exploration, fine motor finger coordination, and cooperative play',
-    image: '/images/facebook/classroom_toddler_learning_play.jpg',
-    alt: 'Toddlers exploring colorful sensory materials in the Early Wings classroom',
   },
   // Authentic Outdoor Learning in Garden Classrooms
   {
