@@ -973,14 +973,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     image: '/images/facebook/classroom_toddler_learning_play.jpg',
     alt: 'Toddlers exploring colorful sensory materials in the Early Wings classroom',
   },
-  {
-    id: 'outdoor-nature-study',
-    category: 'classroom',
-    title: 'LKG & UKG Nature Study & Inquiry',
-    subtitle: 'Connecting classroom concepts with nature, plants, gardening, and environment',
-    image: '/images/facebook/outdoor_nature_study_activity.jpg',
-    alt: 'Early Wings preschool children conducting outdoor nature and science observation',
-  },
   // Authentic Outdoor Learning in Garden Classrooms
   {
     id: 'outdoor-montessori-land-water',
