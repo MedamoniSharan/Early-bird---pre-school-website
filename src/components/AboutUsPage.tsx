@@ -145,8 +145,8 @@ export function AboutUsPage({ onNavigate }: AboutUsPageProps) {
             <div className="bg-white border border-amber-200 rounded-2xl overflow-hidden shadow-2xs group flex flex-col justify-between">
               <div className="relative aspect-[4/3] w-full overflow-hidden bg-slate-100">
                 <ResilientImage
-                  src="/images/campus/early_wings_campus_courtyard_lawn.jpg"
-                  alt="Early Wings Kanuru campus green courtyard lawn and classroom verandas"
+                  src="/images/campus/campus_lawn_morning_meditation.jpg"
+                  alt="Early Wings Kanuru campus green courtyard lawn with students practicing morning meditation"
                   fallbackTitle="Kanuru Campus"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                 />

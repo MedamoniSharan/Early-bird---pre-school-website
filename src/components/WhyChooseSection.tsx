@@ -198,8 +198,8 @@ export function WhyChooseSection() {
                         className="w-full h-full"
                       >
                         <ResilientImage
-                          src="/images/campus/early_wings_campus_courtyard_lawn.jpg"
-                          alt="Early Wings Preschool spacious green courtyard lawn and safe child-friendly campus in Kanuru"
+                          src="/images/campus/campus_lawn_morning_meditation.jpg"
+                          alt="Early Wings Preschool students practicing morning meditation on the spacious green courtyard lawn in Kanuru"
                           fallbackTitle="Safe and Secure Campus"
                           className="w-full h-full object-cover object-center"
                         />

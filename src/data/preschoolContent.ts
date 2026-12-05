@@ -845,6 +845,22 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     alt: 'Early Wings Preschool spacious green courtyard lawn, play structures, and shaded verandas in Kanuru',
   },
   {
+    id: 'campus-lawn-morning-meditation',
+    category: 'outdoor',
+    title: 'Campus Courtyard — Morning Meditation & Mindfulness',
+    subtitle: 'Students and teachers practicing peaceful morning meditation on mats across the green Kanuru campus lawn',
+    image: '/images/campus/campus_lawn_morning_meditation.jpg',
+    alt: 'Early Wings Preschool children sitting on mats practicing morning meditation in the campus courtyard',
+  },
+  {
+    id: 'campus-lawn-yoga-mats',
+    category: 'outdoor',
+    title: 'Campus Lawn — Outdoor Yoga & Stretching',
+    subtitle: 'Energizing morning yoga postures on the lush campus lawn surrounded by painted classroom murals',
+    image: '/images/campus/campus_lawn_yoga_mats.jpg',
+    alt: 'Early Wings Preschool learners practicing yoga stretches on mats on the green campus lawn',
+  },
+  {
     id: 'staff-faculty-garden',
     category: 'classroom',
     title: 'Early Wings Teaching Faculty & Facilitators',
