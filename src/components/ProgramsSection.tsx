@@ -266,10 +266,10 @@ export function ProgramsSection({
                 <div>
                   <div className="aspect-[16/9] w-full overflow-hidden bg-slate-100 relative">
                     <ResilientImage
-                      src="/images/facebook/teachers_and_students_achievement.jpg"
-                      alt="Early Wings UKG children graduating with fluent reading and stage confidence"
+                      src="/images/campus/campus_classroom_phonics_mat_session.jpg"
+                      alt="Principal Karunamai Nandamuri guiding UKG children with phonics reading cards on a classroom mat"
                       fallbackTitle="UKG Classroom"
-                      className="w-full h-full object-cover"
+                      className="w-full h-full object-cover object-center"
                     />
                     <div className="absolute top-3 left-3 bg-[#E11D48] text-white text-xs font-semibold px-3 py-1 rounded-full shadow">
                       UKG · Ages 5–6 Years
