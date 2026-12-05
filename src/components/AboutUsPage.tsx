@@ -294,13 +294,22 @@ export function AboutUsPage({ onNavigate }: AboutUsPageProps) {
                       <span>WhatsApp Enquiry</span>
                     </a>
                     <a
+                      href={SCHOOL_IDENTITY.contact.youtubeChannelUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-2 font-semibold text-[#4C227C] hover:underline underline-offset-4"
+                    >
+                      <YouTubeLogo className="w-5 h-5 shrink-0" />
+                      <span>School YouTube</span>
+                    </a>
+                    <a
                       href={SCHOOL_IDENTITY.contact.youtubeUrl}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-2 font-semibold text-[#4C227C] hover:underline underline-offset-4"
                     >
                       <YouTubeLogo className="w-5 h-5 shrink-0" />
-                      <span>YouTube</span>
+                      <span>Karunamai's Tales</span>
                     </a>
                     <a
                       href={SCHOOL_IDENTITY.contact.facebookUrl}

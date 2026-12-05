@@ -185,13 +185,22 @@ export function AdmissionsSection() {
                     <p className="text-sm font-bold text-slate-900">Official Social Channels</p>
                     <div className="flex flex-wrap items-center gap-x-4 gap-y-2 text-sm mt-1.5">
                       <a
+                        href={SCHOOL_IDENTITY.contact.youtubeChannelUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1.5 font-semibold text-[#4C227C] hover:underline underline-offset-4"
+                      >
+                        <YouTubeLogo className="w-5 h-5 shrink-0" />
+                        <span>School YouTube</span>
+                      </a>
+                      <a
                         href={SCHOOL_IDENTITY.contact.youtubeUrl}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="inline-flex items-center gap-1.5 font-semibold text-[#4C227C] hover:underline underline-offset-4"
                       >
                         <YouTubeLogo className="w-5 h-5 shrink-0" />
-                        <span>YouTube</span>
+                        <span>Karunamai's Tales</span>
                       </a>
                       <a
                         href={SCHOOL_IDENTITY.contact.facebookUrl}

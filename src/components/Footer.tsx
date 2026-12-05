@@ -87,13 +87,22 @@ export function Footer({ onNavigate }: FooterProps) {
                   <span>WhatsApp Enquiry</span>
                 </a>
                 <a
+                  href={SCHOOL_IDENTITY.contact.youtubeChannelUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 hover:text-[#FFBE0B] transition-colors"
+                >
+                  <YouTubeLogo className="w-5 h-5 shrink-0" />
+                  <span>Early Wings YouTube</span>
+                </a>
+                <a
                   href={SCHOOL_IDENTITY.contact.youtubeUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 hover:text-[#FFBE0B] transition-colors"
                 >
                   <YouTubeLogo className="w-5 h-5 shrink-0" />
-                  <span>YouTube</span>
+                  <span>Karunamai's Tales</span>
                 </a>
                 <a
                   href={SCHOOL_IDENTITY.contact.facebookUrl}

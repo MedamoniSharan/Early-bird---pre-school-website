@@ -52,18 +52,25 @@ export function SocialMediaSection({ onNavigate }: SocialMediaSectionProps) {
 
               <div className="pt-3 flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3 sm:gap-4">
                 <a
-                  href={SCHOOL_IDENTITY.contact.youtubeUrl}
+                  href={SCHOOL_IDENTITY.contact.youtubeChannelUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-6 py-3.5 text-sm font-bold text-[#2A104C] bg-[#FFBE0B] hover:bg-[#F5B300] border-b-4 border-[#D99B00] active:translate-y-0.5 rounded-2xl transition-all"
                 >
                   <YouTubeLogo className="w-5 h-5 shrink-0" />
-                  <span>Visit Karunamai Nandamuri on YouTube</span>
+                  <span>Early Wings School YouTube</span>
                   <ExternalLink className="w-4 h-4 shrink-0" aria-hidden="true" />
                 </a>
-                <span className="text-xs font-bold text-slate-600 text-center sm:text-left">
-                  Narrated & Presented by {FOUNDER_PROFILE.name}
-                </span>
+                <a
+                  href={SCHOOL_IDENTITY.contact.youtubeUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-5 py-3.5 text-sm font-bold text-[#4C227C] bg-white hover:bg-amber-50 border-2 border-[#4C227C]/30 rounded-2xl transition-all"
+                >
+                  <YouTubeLogo className="w-5 h-5 shrink-0" />
+                  <span>Karunamai Nandamuri YouTube</span>
+                  <ExternalLink className="w-4 h-4 shrink-0" aria-hidden="true" />
+                </a>
               </div>
             </div>
 
