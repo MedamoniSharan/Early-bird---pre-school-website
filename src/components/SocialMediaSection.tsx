@@ -128,8 +128,8 @@ export function SocialMediaSection({ onNavigate }: SocialMediaSectionProps) {
                 </div>
                 <div className="rounded-xl overflow-hidden aspect-square border border-sky-200 shadow-xs">
                   <img
-                    src="/images/facebook/annual_day_cultural_dance_celebration.jpg"
-                    alt="Annual Day cultural performance from Facebook"
+                    src="/images/annual_day/annual_day_group_cultural_dance.jpg"
+                    alt="Annual Day cultural dance performance at Early Wings Preschool"
                     className="w-full h-full object-cover"
                   />
                 </div>
