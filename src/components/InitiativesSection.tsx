@@ -236,7 +236,17 @@ export function InitiativesSection({ onNavigate }: InitiativesSectionProps) {
                     className="inline-flex items-center gap-2 px-4 py-2 text-xs sm:text-sm font-bold text-[#2A104C] bg-[#FFBE0B] hover:bg-[#F5B300] border-b-4 border-[#D99B00] rounded-xl transition-all"
                   >
                     <YouTubeLogo className="w-4 h-4 shrink-0" />
-                    <span>Watch on YouTube</span>
+                    <span>Karunamai's Tales</span>
+                    <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
+                  </a>
+                  <a
+                    href={SCHOOL_IDENTITY.contact.youtubeChannelUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 px-4 py-2 text-xs sm:text-sm font-bold text-[#4C227C] bg-white hover:bg-amber-50 border-2 border-[#4C227C]/30 rounded-xl transition-all"
+                  >
+                    <YouTubeLogo className="w-4 h-4 shrink-0" />
+                    <span>School YouTube</span>
                     <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
                   </a>
                   <button
