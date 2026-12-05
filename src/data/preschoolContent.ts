@@ -1210,9 +1210,9 @@ export interface ParentFeedbackItem {
 
 export const PARENT_FEEDBACK: ParentFeedbackItem[] = [
   {
-    id: 'feedback-sriyansh-mother',
-    author: "Sriyansh's Mother",
-    relation: 'Mother of Hadvitha · Early Wings Parent',
+    id: 'feedback-hadvitha-mother',
+    author: "Hadvitha's Mother",
+    relation: 'Early Wings Preschool Parent',
     accentColor: '#4C227C',
     highlight: 'Confidence, Hands-On Montessori Learning & Independence',
     paragraphs: [
