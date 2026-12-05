@@ -901,6 +901,22 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     alt: 'Early Wings Preschool learners practicing yoga stretches on mats on the green campus lawn',
   },
   {
+    id: 'campus-lawn-parachute-play',
+    category: 'outdoor',
+    title: 'Campus Lawn — Cooperative Ribbon & Parachute Play',
+    subtitle: 'Teachers and students playing vibrant group coordination games on the sunny green campus lawn',
+    image: '/images/campus/campus_lawn_parachute_play.jpg',
+    alt: 'Early Wings teachers and preschoolers playing a colourful fabric coordination game on the campus lawn',
+  },
+  {
+    id: 'campus-classroom-phonics-session',
+    category: 'classroom',
+    title: 'Campus Classroom — Guided Phonics & Reading Lab',
+    subtitle: 'Small-group Montessori phonics picture-word matching with Principal Karunamai Nandamuri',
+    image: '/images/campus/campus_classroom_phonics_mat_session.jpg',
+    alt: 'Principal Karunamai Nandamuri guiding children with Montessori phonics matching cards on a classroom mat',
+  },
+  {
     id: 'staff-faculty-garden',
     category: 'classroom',
     title: 'Early Wings Teaching Faculty & Facilitators',
